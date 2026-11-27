@@ -15,7 +15,7 @@ let package = Package(
     ],
     dependencies: [
         .package(        
-            url: "https://github.com/kuying-ads/kuyingSDK_Spm.git", "6.0.1"..."999.0.0"
+            url: "https://github.com/kuying-ads/kuyingSDK_Spm.git", "6.5.91"..."999.0.0"
         )
     ],
     targets: [
