@@ -15,14 +15,14 @@ let package = Package(
     ],
     dependencies: [
         .package(        
-            url: "https://github.com/kuying-ads/kuyingSDK_Spm.git", "6.5.91"..."999.0.0"
+            url: "https://github.com/kuying-ads/kuyingSDK_Spm.git", "6.5.95"..."999.0.0"
         )
     ],
     targets: [
         .binaryTarget(
             name: "SmartdigimktCNDomainSwitchAdapter",
-            url: "https://sz-kuying-sdk.oss-accelerate.aliyuncs.com/pkgs/SDK/iOS_v2/cn/DomainSwitch/v6.0.1/SmartdigimktCNDomainSwitchAdapter.zip",
-            checksum: "838ff198e27e4debbcbc2b415ecfbb8196b698ce58b35b9fefe39b2d92f81d73"
+            url: "https://sz-kuying-sdk.oss-accelerate.aliyuncs.com/pkgs/SDK/iOS_v2/cn/DomainSwitch/v6.5.95/SmartdigimktCNDomainSwitchAdapter.zip",
+            checksum: "d2876bbc091b6ebf344ab0ff9cc2b72f5d63c618510dab5f8f53203b01dc7830"
         ),
         // 包装 target：同时依赖 Adapter 的 binary 和 CNSDK 的 product
         .target(

@@ -2,13 +2,13 @@
 
 An optional iOS domain switch adapter distributed through Swift Package Manager.
 The adapter package depends on the `SmartdigimktCNSDK` product from
-`SmartdigimktCNSDK_SPM`, supporting SDK versions from `6.5.91`
+`SmartdigimktCNSDK_SPM`, supporting SDK versions from `6.5.95`
 through `999.0.0` (inclusive).
 
 ## Requirements
 
 - iOS 10.0 or later
-- Xcode 15.0 or later
+- Xcode 16.0 or later
 
 ## Installation
 
@@ -21,11 +21,10 @@ through `999.0.0` (inclusive).
    https://github.com/kuying-ads/kuyingDomainSwitchAdapter_Spm.git
    ```
 
-3. Select the exact version `6.5.91`.
+3. Select the exact version `6.5.95`.
 4. Add the `SmartdigimktCNDomainSwitchAdapter` product to the app target.
-5. Add `-ObjC` to the app target's **Other Linker Flags**.
 
-The package resolves `SmartdigimktCNSDK_SPM` within `"6.5.91"..."999.0.0"`
+The package resolves `SmartdigimktCNSDK_SPM` within `"6.5.95"..."999.0.0"`
 and uses its `SmartdigimktCNSDK` product as the adapter dependency.
 
 ### Package.swift
@@ -34,21 +33,9 @@ and uses its `SmartdigimktCNSDK` product as the adapter dependency.
 dependencies: [
     .package(
         url: "https://github.com/kuying-ads/kuyingDomainSwitchAdapter_Spm.git",
-        exact: "6.5.91"
+        exact: "6.5.95"
     )
 ]
 ```
 
 Add the `SmartdigimktCNDomainSwitchAdapter` product to the application target.
-
-## Package structure
-
-The public product contains the Adapter binary and a support target. The
-support target connects the Adapter binary to the `SmartdigimktCNSDK` product.
-
-```text
-SmartdigimktCNDomainSwitchAdapter
-├── SmartdigimktDomainSwitchAdapter.xcframework
-└── SmartdigimktCNSDK
-    └── SmartdigimktSDK.xcframework
-```
